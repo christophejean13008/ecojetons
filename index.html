@@ -238,7 +238,7 @@ table.suivi th{font-size:11px;opacity:.75;text-transform:uppercase;letter-spacin
   .v-camembert{width:min(40vh,260px)} .v-fusee{height:min(48vh,260px)} .v-verre{height:min(46vh,220px)} .v-escalier{height:min(40vh,200px)}
 }
 </style>
-<script>fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/adaptjetons.json").then(function(r){return r.json();}).then(function(n){return fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/adaptjetons.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify((n||0)+1)});}).catch(function(){});</script>
+<script>(function(){if(document.referrer&&document.referrer.indexOf('christophejean13008.github.io/all/')>=0)return;fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/adaptjetons.json").then(function(r){return r.json();}).then(function(n){return fetch("https://boussoleebep-stats-default-rtdb.europe-west1.firebasedatabase.app/counts/adaptjetons.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify((n||0)+1)});}).catch(function(){});})();</script>
 </head>
 <body>
 <div class="deco" id="deco"></div>
